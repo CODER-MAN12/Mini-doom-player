@@ -1,5 +1,5 @@
 Item,Qty,Supplier,Cost/item,Total Cost,link
-J1,1,DigiKey,$0.35,$0.35,https://www.digikey.ca/en/products/detail/same-sky-formerly-cui-devices/UJ20-C-H-G-SMT-P16-TR/10258133
+USB C Receptacle 16P,1,DigiKey,$0.35,$0.35,https://www.digikey.ca/en/products/detail/same-sky-formerly-cui-devices/UJ20-C-H-G-SMT-P16-TR/10258133
 R1,1,DigiKey,$0.01,$0.01,https://www.digikey.ca/en/products/filter/chip-resistor-surface-mount/52
 R2,1,DigiKey,$0.01,$0.01,https://www.digikey.ca/en/products/filter/chip-resistor-surface-mount/52
 SW1-SW8,8,DigiKey,$1.60,$12.80,https://www.digikey.ca/en/products/detail/c-k/PTS125SM43-2-LFS/2039218

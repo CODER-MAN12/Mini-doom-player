@@ -6,7 +6,7 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/fwfcpq7b3b57354cx0xbl4gy)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> it is a like gaming console but only for doom
+> it is a like gaming console but only for doom. I will try to make it so it can also make custom maps which could be fun but if the esp32 is too weak i could just add a lot of mini games.
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ so i have started the schematics and it has been going good. I am almost done i 
 
 **2h**
 
-so i am finally done all of the schematics and i have started to work on the actual pcbs and i think it is time that i start ordering pcbs from pcb way so i can start coding all of my boards which will be trick.
+so i am finally done all of the schematics and i have started to work on the actual pcbs and i think it is time that i start ordering pcbs from pcb way so i can start coding all of my boards which will be trick. 
 
 ![Screenshot 2026-10-29 190908](https://halflife.hackclub-assets.com/sessions/qudF2uGoefaEKMfrePSRUaDMW4MwV76q/c9739158ad27f0073f14ef80de36938f554ee60c2f509ac86eb62e608893b74d.png)
 
@@ -76,6 +76,7 @@ so i am finally done all of the schematics and i have started to work on the act
 **4h**
 
 So i have been working on my circuit board design late at night so im probably going to finish it by 3 am then i have so many school projects im cooked. But atleast im almost goint to reach 50 percent now.
+
 
 ![Screenshot 2026-10-31 234646](https://halflife.hackclub-assets.com/sessions/qudF2uGoefaEKMfrePSRUaDMW4MwV76q/e91cc013ce4052ca8f5437a42c50eea335c95e32b410db873ee75f8d4435869a.png)
 
@@ -90,6 +91,8 @@ So i have been working on my circuit board design late at night so im probably g
 **4h**
 
 so im fifty percent done almost done all the wiring and then have to fix every error where is probably alot of them. but im excited to finish this project with everything done right hopefully ok but now i just need to finish everything
+
+
 
 ![Screenshot 2026-11-01 002933](https://halflife.hackclub-assets.com/sessions/qudF2uGoefaEKMfrePSRUaDMW4MwV76q/cc4002ec59dbc4b29413a4c1dfab2017c05e1a0dfef458206142384e5772e396.png)
 
