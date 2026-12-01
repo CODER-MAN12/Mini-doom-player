@@ -1,7 +1,7 @@
 Item,Qty,Supplier,Cost/item,Total Cost,link
 USB C Receptacle 16P,1,DigiKey,$0.35,$0.35,https://www.digikey.ca/en/products/detail/same-sky-formerly-cui-devices/UJ20-C-H-G-SMT-P16-TR/10258133
 5.1k Resistor 0402,2,DigiKey,$0.01,$0.02,https://www.digikey.ca/en/products/filter/chip-resistor-surface-mount/52
-SW1-SW8,8,DigiKey,$1.60,$12.80,https://www.digikey.ca/en/products/detail/c-k/PTS125SM43-2-LFS/2039218
+PTS125 Tactile Switch,8,DigiKey,$1.60,$12.80,https://www.digikey.ca/en/products/detail/c-k/PTS125SM43-2-LFS/2039218
 U1,1,Mouser,$35.00,$35.00,https://www.mouser.ca/c/?q=EA_eDIPTFT70-A
 U2,1,DigiKey,$3.80,$3.80,https://www.digikey.ca/en/products/detail/espressif-systems/ESP32-S3-WROOM-1-N8/15200089
 U3,1,DigiKey,$0.25,$0.25,https://www.digikey.ca/en/products/detail/stmicroelectronics/LD1117S33TR/625157
